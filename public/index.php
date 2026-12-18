@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\Disponibilite;
 use App\Validation;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
@@ -45,9 +46,10 @@ Flight::route('POST /reserver', function () {
     $dateJour = trim((string) ($donnees['date_jour'] ?? '2026-03-02'));
 
     // Ordre imposé : R1, puis R2, puis R3, puis R4. Le premier refus s'affiche seul.
-    // R3 et R4 (T3) seront ajoutées à la suite par le deuxième étudiant.
     $erreur = Validation::verifierR1($saisie['client'], $saisie['couverts'], $saisie['menu'], $pdo)
-        ?? Validation::verifierR2($saisie['date_debut'], $saisie['date_fin']);
+        ?? Validation::verifierR2($saisie['date_debut'], $saisie['date_fin'])
+        ?? Disponibilite::verifierR3($dateJour, $saisie['date_debut'])
+        ?? Disponibilite::verifierR4($pdo, $saisie['date_debut'], $saisie['date_fin'], (int) $saisie['couverts']);
 
     if ($erreur !== null) {
         afficherAccueil($pdo, $erreur, 'erreur', $saisie, $dateJour);

@@ -17,7 +17,4 @@ Une ligne par demande.
 | 2 | 2026-12-18 15:51 | Claude | J'ai demandé à Claude de m'aider à réaliser le TP cantine en binôme et de me fournir le code de mes tâches T1 (route POST /reserver) et T2 (validation R1 et R2) | **Gardée en partie.** J'ai pris `public/index.php` (T1) et `src/Validation.php` (T2). **Rejetée** : le fichier `Disponibilite.php` (R3 et R4), qui est la tâche T3 d'Udo, pas la mienne ; je l'ai fait retirer. | Chaque test approuvee | 849a093 |
 | 3 | 2026-12-18 [heure] | Claude | Demande d'une phrase résumant ma demande pour remplir ce journal, puis de compléter ce journal d'après ce qui a été fait. | **Gardée.** Texte de ce journal relu et corrigé par moi. | Relecture : les lignes correspondent à ce qui s'est passé dans la conversation. | Aucun (journal, pas de commit de code) |
 
-## Bilan personnel
-
-- Une réponse de l'IA que j'ai trouvée fausse ou incomplète, et comment je l'ai vu : Claude m'a d'abord fourni aussi le fichier `Disponibilite.php` (T3), alors que cette tâche est celle d'Udo. Je l'ai vu en relisant la répartition des tâches. De plus, Claude n'a pas pu exécuter le code (PHP non disponible chez lui) : il fallait donc le vérifier moi-même avec les jeux d'essai.
-- Une partie de mon code que je sais expliquer sans l'aide de l'IA : 
+## Bilan personnel:

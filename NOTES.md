@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RAHARIJAONA Valimbavaka Herilalaina | ETU004950 | Hery004950 |
+| Étudiant B | RAJOHNSON Udo | ETU004840 | rajohnsonudo-pixel |
 
 Adresse du dépôt public : 
 
