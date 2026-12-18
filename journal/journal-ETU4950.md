@@ -15,7 +15,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 15:19 | Dépôt public créé, premier commit « first commit » | 57ad9f9 | Page d'accueil affichée | Herilalaina a cloné le dépôt et lancé la page : il voit la même liste de 10 réservations |
-| | | | | |
+| 2026-12-18 16:11 | T1 et T2 | 849a093 | teste des cas R1 et R2 | Udo a relue, remaque : le code est correcte |
 | | | | | |
 
 ## Difficultés rencontrées
